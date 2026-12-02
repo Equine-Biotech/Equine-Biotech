@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Page Not Found (404) | Equine Biotech</title>
+<meta name="description" content="The page you requested could not be found on the Equine Biotech website. Return to our home page or contact Equine Biotech in Bengaluru, India.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#faf7f0">
+
+<link rel="icon" href="/images/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+
+<style>
+:root {
+  --brand: #1f4f8a;
+  --brand-mid: #255c98;
+  --ivory: #faf7f0;
+  --tint: #e5eff9;
+  --sand: #f1ebdb;
+  --ink: #202a36;
+  --mute: #4f5a67;
+  --line: #d5dce5;
+}
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  background: var(--ivory);
+  color: var(--ink);
+  font: 17px/1.65 "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+h1, h2, h4 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 0;
+}
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--brand-mid); outline-offset: 3px; }
+.wrap { width: 100%; max-width: 1160px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 28px); }
+.skip {
+  position: absolute; left: -9999px; top: 8px;
+  background: #fff; color: var(--brand); font-weight: 600;
+  padding: 10px 16px; border: 2px solid var(--brand); z-index: 999;
+}
+.skip:focus { left: 12px; }
+header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(250, 247, 240, 0.96);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 1px 0 var(--line);
+}
+header .wrap {
+  position: relative; display: flex; align-items: center;
+  justify-content: space-between; gap: 20px; min-height: 72px;
+}
+.logo {
+  display: flex; align-items: center; gap: 10px; flex-shrink: 0;
+  white-space: nowrap; font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(20px, 2.2vw, 25px); text-decoration: none; color: var(--brand);
+}
+.logo img { width: auto; height: clamp(34px, 3.8vw, 44px); display: block; }
+nav { display: flex; align-items: center; gap: clamp(12px, 1.5vw, 22px); }
+nav a { font-size: 14px; font-weight: 500; text-decoration: none; white-space: nowrap; }
+nav a:hover { color: var(--brand); text-decoration: underline; text-underline-offset: 6px; }
+nav a.enq {
+  border: 1.5px solid var(--brand-mid); color: var(--brand);
+  padding: 8px 18px; border-radius: 3px;
+}
+nav a.enq:hover { background: var(--brand-mid); color: #fff; text-decoration: none; }
+.menu {
+  display: none; background: none; border: 1.5px solid var(--brand-mid);
+  border-radius: 3px; color: var(--brand); padding: 8px 14px;
+  font: inherit; font-size: 14px; font-weight: 600; cursor: pointer;
+}
+main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: clamp(56px, 9vw, 110px) 0;
+}
+.error-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--brand-mid);
+  border-radius: 6px;
+  padding: clamp(28px, 5vw, 52px);
+  max-width: 720px;
+}
+.eyebrow {
+  font-size: 12.5px; font-weight: 600; letter-spacing: 0.16em;
+  text-transform: uppercase; color: var(--brand-mid); margin-bottom: 12px;
+}
+h1 {
+  font-size: clamp(32px, 4.6vw, 52px);
+  color: var(--brand);
+  margin-bottom: 16px;
+}
+.error-card p {
+  color: var(--mute);
+  margin: 0 0 22px;
+  max-width: 42em;
+}
+.actions {
+  display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px;
+}
+.btn {
+  display: inline-block; background: var(--brand-mid); color: #fff;
+  padding: 13px 26px; border-radius: 3px; text-decoration: none;
+  font-size: 15px; font-weight: 500;
+}
+.btn:hover { background: var(--brand); }
+.btn.ghost {
+  background: transparent; color: var(--brand);
+  border: 1.5px solid var(--brand-mid);
+}
+.btn.ghost:hover { background: var(--brand-mid); color: #fff; }
+.quick-contact {
+  padding-top: 18px; border-top: 1px solid var(--line);
+  font-size: 14.5px; color: var(--mute);
+}
+.quick-contact a { color: var(--brand-mid); font-weight: 600; text-decoration: none; }
+.quick-contact a:hover { text-decoration: underline; }
+footer {
+  background: var(--sand); color: var(--mute);
+  padding: 40px 0 32px; font-size: 14.5px;
+}
+footer .wrap { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 32px; }
+.flogo-link { display: inline-block; margin: 0 0 12px; text-decoration: none; }
+.flogo { display: block; width: 150px; height: auto; }
+footer h4 {
+  margin: 0 0 10px; font: 600 12.5px/1 system-ui, sans-serif;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink);
+}
+footer a { display: block; text-decoration: none; margin: 6px 0; color: var(--mute); }
+footer a:hover { color: var(--brand); text-decoration: underline; }
+.note {
+  grid-column: 1 / -1; border-top: 1px solid var(--line);
+  padding-top: 18px; font-size: 12.5px;
+}
+@media (max-width: 1020px) {
+  header .wrap { min-height: 64px; }
+  .menu { display: block; position: relative; z-index: 2; }
+  nav {
+    position: absolute; top: 100%; left: 0; right: 0; width: 100%;
+    height: calc(100dvh - 64px); padding: 32px clamp(20px, 6vw, 48px);
+    background: var(--ivory); flex-direction: column; justify-content: flex-start;
+    gap: 8px; overflow-y: auto; display: none; border-top: 1px solid var(--line);
+  }
+  nav.open { display: flex; }
+  nav a { width: 100%; padding: 12px 0; font-size: 20px; text-align: center; }
+  nav a.enq { padding: 12px 20px; margin-top: 12px; }
+}
+@media (max-width: 860px) {
+  footer .wrap { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Equine Biotech home">
+      <img src="/images/logo-mark.png" alt="" width="66" height="43">
+      <span>Equine Biotech</span>
+    </a>
+    <button class="menu" id="mb" type="button" aria-expanded="false" aria-controls="nv">Menu</button>
+    <nav id="nv" aria-label="Main navigation">
+      <a href="index.html#about">About</a>
+      <a href="index.html#achievements">Achievements</a>
+      <a href="index.html#science">Capabilities</a>
+      <a href="index.html#animal">Animal health</a>
+      <a href="index.html#research">Research</a>
+      <a href="index.html#onehealth">One Health</a>
+      <a class="enq" href="index.html#contact">Get in touch</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <div class="error-card">
+      <div class="eyebrow">Error 404</div>
+      <h1>Page not found</h1>
+      <p>The page you requested may have been moved, renamed or is no longer available. You can return to the Equine Biotech home page or explore our diagnostic and scientific capabilities below.</p>
+      <div class="actions">
+        <a class="btn" href="index.html">Return to Home</a>
+        <a class="btn ghost" href="index.html#science">Explore capabilities</a>
+        <a class="btn ghost" href="index.html#contact">Get in touch</a>
+      </div>
+      <div class="quick-contact">
+        Need direct assistance? Telephone: <span>-- ----------</span> or email <a href="mailto:director@equinebiotech.net">director@equinebiotech.net</a>.
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="flogo-link" href="index.html" aria-label="Equine Biotech home">
+        <img class="flogo" src="/images/logo-full.png" alt="Equine Biotech" width="150" height="93">
+      </a><br>
+      Genomics-facilitated healthcare.<br>
+      Incubated at the Indian Institute of Science (IISc), Bengaluru.
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <a href="index.html#about">About Equine Biotech</a>
+      <a href="index.html#achievements">Achievements</a>
+      <a href="index.html#science">Scientific capabilities</a>
+      <a href="index.html#animal">Animal health</a>
+      <a href="index.html#onehealth">One Health</a>
+    </div>
+    <div>
+      <h4>Get in touch</h4>
+      <span style="display:block;margin:6px 0">-- ----------</span>
+      <a href="mailto:director@equinebiotech.net">director@equinebiotech.net</a>
+      <a href="index.html#contact">Enquiry form</a>
+    </div>
+    <div class="note">&copy; <span id="copyrightYear">2026</span> Equine Biotech Private Limited.</div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var mb = document.getElementById('mb');
+  var nv = document.getElementById('nv');
+  function setOpen(open) {
+    if (!mb || !nv) return;
+    nv.classList.toggle('open', open);
+    mb.setAttribute('aria-expanded', String(open));
+    mb.textContent = open ? 'Close' : 'Menu';
+  }
+  if (mb && nv) {
+    mb.addEventListener('click', function () { setOpen(!nv.classList.contains('open')); });
+    nv.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && nv.classList.contains('open')) { setOpen(false); mb.focus(); }
+    });
+  }
+  var yr = document.getElementById('copyrightYear');
+  if (yr) yr.textContent = String(new Date().getFullYear());
+})();
+</script>
+</body>
+</html>
